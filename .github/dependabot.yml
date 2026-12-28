@@ -37,8 +37,8 @@ updates:
     # Every dependency is a devDependency and nothing is published, so no
     # bump changes what anyone installs.
     commit-message:
-      prefix: 'chore'
-      prefix-development: 'chore'
+      prefix: 'chore(deps-dev)'
+      prefix-development: 'chore(deps-dev)'
     # One PR for routine (minor/patch) bumps keeps package-lock.json conflicts
     # to a minimum; majors stay separate so they can be reviewed individually.
     groups:
